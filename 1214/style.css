@@ -1,0 +1,340 @@
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    background: #eee8dc;
+    font-family: 'Pretendard';
+}
+
+
+nav {
+    width: 100%;
+    height: 70px;
+    background: #fff;
+}
+
+ul {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding-right: 10%;
+}
+
+li {
+    color: #222;
+    padding: 22px 20px;
+    font-family: 'Pretendard';
+    font-weight: 500;
+    font-size: 18px;
+    letter-spacing: -0.5px;
+    transition: 0.5s;
+}
+
+li:hover {
+    background: #222;
+    color: #fff;
+    border-radius: 30px;
+    padding: 14px 20px;
+    transition: 0.5s;
+    margin-top: 8px;
+    text-align: center;
+}
+
+
+section {
+    width: 100%;
+}
+
+.box0 {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+/* 1번 영역 : 메인 이미지 */
+.box1 {
+    height: 703px;
+    background: #eee8dc;
+}
+
+.box1 > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+.box2 {
+    height: 1352px;
+    background: #eee8dc;
+}
+
+.title1 {
+    position: absolute;
+    top: 90px;
+    left: 2.5%;
+    display: flex;
+    align-items: baseline;
+    gap: 15px;
+    color: #111;
+}
+
+.title1 h1 {
+    font-size: 58px;
+    font-weight: 700;
+    letter-spacing: -2px;
+}
+
+.title1 span {
+    font-size: 27px;
+}
+
+.box2-1 {
+    position: absolute;
+    top: 170px;
+    left: 2.5%;
+    width: 59%;
+    height: 635px;
+    border: 3px solid #77736b;
+    padding: 42px 55px;
+    color: #111;
+}
+
+.txt1 {
+    font-size: 27px;
+    font-weight: 700;
+    margin-bottom: 65px;
+}
+
+.txt2 {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.txt2 p {
+    margin-bottom: 22px;
+}
+
+.img1 {
+    position: absolute;
+    top: 170px;
+    right: 2.5%;
+    width: 33.5%;
+    height: 635px;
+    object-fit: cover;
+    border: 3px solid #77736b;
+}
+
+.img2 {
+    position: absolute;
+    top: 755px;
+    left: 2.5%;
+    width: 27.5%;
+    height: 550px;
+    object-fit: cover;
+    border: 3px solid #77736b;
+}
+
+.box2-2 {
+    position: absolute;
+    top: 755px;
+    left: 32.5%;
+    width: 65%;
+    height: 550px;
+    border: 3px solid #77736b;
+    padding: 75px 38px;
+    color: #111;
+}
+
+.txt3 {
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+.txt3 p {
+    margin-top: 22px;
+}
+
+.box2-2 img {
+    position: absolute;
+    width: 42%;
+    height: 62%;
+    right: 0;
+    bottom: 0;
+    object-fit: contain;
+}
+
+
+.box3 {
+    height: 1534px;
+    background: #eee8dc;
+}
+
+.title2 {
+    width: 100%;
+    height: 100px;
+    background: #000;
+    color: #fff;
+    text-align: center;
+    font-size: 43px;
+    padding-top: 24px;
+}
+
+.gallery {
+    position: relative;
+    width: 100%;
+    height: 1434px;
+    background: #eee8dc;
+}
+
+.gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border: 3px solid #77736b;
+}
+
+.art1 {
+    position: absolute;
+    left: 2.5%;
+    top: 25px;
+    width: 29%;
+    height: 560px;
+}
+
+.art2 {
+    position: absolute;
+    left: 33%;
+    top: 25px;
+    width: 24%;
+    height: 520px;
+}
+
+.art3 {
+    position: absolute;
+    right: 2.5%;
+    top: 25px;
+    width: 29%;
+    height: 610px;
+}
+
+.art4 {
+    position: absolute;
+    left: 8%;
+    top: 620px;
+    width: 24%;
+    height: 600px;
+}
+
+.art5 {
+    position: absolute;
+    left: 33%;
+    top: 580px;
+    width: 24%;
+    height: 340px;
+}
+
+.art6 {
+    position: absolute;
+    left: 33%;
+    top: 950px;
+    width: 24%;
+    height: 270px;
+}
+
+.art7 {
+    position: absolute;
+    right: 2.5%;
+    top: 665px;
+    width: 29%;
+    height: 555px;
+}
+
+
+.box4 {
+    height: 567px;
+    background: #000;
+}
+
+.box4 > img {
+    position: absolute;
+    left: 10%;
+    top: 0;
+    width: 46%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.txt4 {
+    position: absolute;
+    top: 65px;
+    right: 4%;
+    width: 38%;
+    color: #fff;
+    text-align: center;
+}
+
+.txt4 h2 {
+    font-size: 37px;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.txt4 h3 {
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 58px;
+}
+
+.txt4 p {
+    font-size: 21px;
+    line-height: 1.5;
+    margin-bottom: 38px;
+}
+
+/* 5번 영역 : 하단 로고 */
+.box5 {
+    height: 370px;
+    background: #fff;
+}
+
+.box5 > img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 62%;
+    height: auto;
+}
+
+
+.box3::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 104px;
+    background: #000;
+}
